@@ -42,3 +42,6 @@ In the third version, I have grouped the start and stop buttons in a way that ma
 Note, however, that some details are not included in this example model. For example, if this were a real design, I would add a clearer label to the rotary switch to indicate the direction of rotation. I would also look more closely at the feedback aspect of Norman's principles and use audible cues to tell the user how far the knob is turned, for example.
 
 # Reflection
+I thought this was a fun exercise because it made me think about a lot of small design decisions we encounter in our everyday lives. Our teachers showed us a video during their presentation that talked about how people can be subconsciously influenced by the way something is designed (specifically, how annoying doors can be). This really resonated with me because as a media student I'm always trying to think about how people will use my products and this video really showed how anyone, even smart or patient people, can be inconvenienced by dumb design.
+
+Going forward, I will be consulting Norman's design principles more often, as I have found them to be great rules of thumb for designing media products.
