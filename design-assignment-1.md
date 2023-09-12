@@ -1,0 +1,1 @@
+For this assignment, I chose the Bosch microwave that is in the TQ 5 section of the building. I didn't find this microwave very user friendly and had problems using it before.
