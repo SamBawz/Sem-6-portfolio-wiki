@@ -1,1 +1,1 @@
-- [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/design-assignment-1)
+- [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
