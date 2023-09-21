@@ -4,15 +4,23 @@
 - [!Reflection]()
 - [!FeedPulse]()
 
+##### External links
+- [!Solo project miro board]()
+- [!Solo project repository]()
+- [!Group project miro board]()
+- [!Group project repository]()
+
 <hr>
 
 ##### Workshops
 - [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
 ##### Solo project
 - [!Professional interview]()
+- [!Ideation phase]()
 - [!React Native prototype]()
 ##### Group project
-- [!Group project communication]()
+- [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
+- [!Stakeholder communication]()
 - [!Debriefing]()
 
 <hr>
