@@ -19,9 +19,14 @@
 - [!Ideation phase]()
 - [!React Native prototype]()
 ##### Group project
-- [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
-- [!Stakeholder communication (je rol en meeting files gaan hier)]()
-- [!Debriefing]()
+- Sprint 0
+  - [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
+  - [!Stakeholder communication (je rol en meeting files gaan hier)]()
+  - [!Debriefing]()
+- Sprint 1 - Ideation
+  - [!Brainstorm session]()
+  - [!Competitive analysis]()
+ 
 
 <hr>
 
