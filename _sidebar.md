@@ -1,41 +1,45 @@
+!! = does not exist yet
+
+! = is not finished yet
+
 ##### General
 - [!Home](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/home)
-- [!Reading guide]()
-- [!Reflection]()
-- [!FeedPulse]()
+- [!!Reading guide]()
+- [!!Reflection]()
+- [!!FeedPulse]()
 
 ##### External links
-- [!Solo project miro board]()
-- [!Solo project repository]()
-- [!Group project miro board]()
-- [!Group project repository]()
+- [!!Solo project miro board]()
+- [!!Solo project repository]()
+- [!!Group project miro board]()
+- [!!Group project repository]()
 
 <hr>
 
 ##### Workshops
 - [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
 ##### Solo project
-- [!An overview]()
-- [!Reflection]()
+- [!!An overview]()
+- [!!Reflection]()
 - Sprint 0
-  - [!Market analysis]()
-  - [!Custom case proposal]()
+  - [!!Market analysis]()
+  - [!!Custom case proposal]()
 - Sprint 1 - Ideation
-  - [!Research document]()
-  - [!Professional interview]()
-  - [!Brainstorm session]()
-  - [!React Native prototype]()
+  - [!!Research document]()
+  - [!!Professional interview]()
+  - [!!Brainstorm session]()
+  - [!!React Native prototype]()
 ##### Group project
-- [!An overview]()
-- [!Reflection]()
+- [!!An overview]()
+- [!!Reflection]()
 - Sprint 0
-  - [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
-  - [!Stakeholder communication (je rol en meeting files gaan hier)]()
-  - [!Debriefing]()
+  - [!!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
+  - [!!Stakeholder communication (je rol en meeting files gaan hier)]()
+  - [!!Debriefing]()
 - Sprint 1 - Ideation
-  - [!Research document]()
-  - [!Brainstorm session]()
-  - [!Competitive analysis]()
+  - [!!Research document]()
+  - [!!Brainstorm session]()
+  - [!!Competitive analysis]()
  
 
 <hr>
