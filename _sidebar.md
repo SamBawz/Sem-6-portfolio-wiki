@@ -15,6 +15,7 @@
 ##### Workshops
 - [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
 ##### Solo project
+- [!Custom case proposal]()
 - [!Professional interview]()
 - [!Ideation phase]()
 - [!React Native prototype]()
