@@ -1,5 +1,5 @@
 ##### General
-- [!Home]()
+- [!Home](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/home)
 - [!Reading guide]()
 - [!Reflection]()
 - [!FeedPulse]()
