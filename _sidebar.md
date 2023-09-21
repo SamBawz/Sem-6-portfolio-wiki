@@ -33,6 +33,7 @@
   - [!Stakeholder communication (je rol en meeting files gaan hier)]()
   - [!Debriefing]()
 - Sprint 1 - Ideation
+  - [!Research document]()
   - [!Brainstorm session]()
   - [!Competitive analysis]()
  
