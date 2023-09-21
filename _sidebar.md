@@ -15,11 +15,18 @@
 ##### Workshops
 - [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
 ##### Solo project
-- [!Custom case proposal]()
-- [!Professional interview]()
-- [!Ideation phase]()
-- [!React Native prototype]()
+- [!An overview]()
+- [!Reflection]()
+- Sprint 0
+  - [!Market analysis]()
+  - [!Custom case proposal]()
+- Sprint 1 - Ideation
+  - [!Professional interview]()
+  - [!Brainstorm session]()
+  - [!React Native prototype]()
 ##### Group project
+- [!An overview]()
+- [!Reflection]()
 - Sprint 0
   - [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
   - [!Stakeholder communication (je rol en meeting files gaan hier)]()
