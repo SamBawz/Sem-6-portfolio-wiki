@@ -21,6 +21,7 @@
   - [!Market analysis]()
   - [!Custom case proposal]()
 - Sprint 1 - Ideation
+  - [!Research document]()
   - [!Professional interview]()
   - [!Brainstorm session]()
   - [!React Native prototype]()
