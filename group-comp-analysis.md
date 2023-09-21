@@ -1,0 +1,1 @@
+[Analysis link](https://git.fhict.nl/I479233/semester-6-portfolio/-/blob/main/Group%20project/Sprint%201/Competitive%20analysis%20-%20Blind%20app.docx)
