@@ -20,7 +20,7 @@
 - [!React Native prototype]()
 ##### Group project
 - [!Plan of approach (afspraken en platformen/tools die we gebruiken)]()
-- [!Stakeholder communication]()
+- [!Stakeholder communication (je rol en meeting files gaan hier)]()
 - [!Debriefing]()
 
 <hr>
