@@ -13,6 +13,7 @@
 - [!React Native prototype]()
 ##### Group project
 - [!Group project communication]()
+- [!Debriefing]()
 
 <hr>
 
