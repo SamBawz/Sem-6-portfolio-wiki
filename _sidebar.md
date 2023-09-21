@@ -32,9 +32,9 @@
 <hr>
 
 ##### Learning outcomes
-- [!Analysis]()
-- [!Advice]()
-- [!Design]()
-- [!Realisation]()
-- [!Manage & Control]()
-- [!Professional skills]()
+- [!Analysis](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/analysis)
+- [!Advice](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/advice)
+- [!Design](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design)
+- [!Realisation](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/realisation)
+- [!Manage & Control](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/manage-and-control)
+- [!Professional skills](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/professional-skills)
