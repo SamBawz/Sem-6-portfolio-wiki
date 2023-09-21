@@ -39,7 +39,7 @@
 - Sprint 1 - Ideation
   - [!!Research document]()
   - [!!Brainstorm session]()
-  - [!!Competitive analysis]((https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-comp-analysis))
+  - [!Competitive analysis](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-comp-analysis)
  
 
 <hr>
