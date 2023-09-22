@@ -9,10 +9,10 @@
 - [!!FeedPulse]()
 
 ##### External links
-- [!!Solo project miro board]()
+- [Solo project miro board](https://miro.com/app/board/uXjVMnhVNgc=/?share_link_id=296820211943)
 - [!!Solo project repository]()
-- [!!Group project miro board]()
-- [!!Group project repository]()
+- [Group project miro board](https://miro.com/app/board/uXjVMlyJY1M=/?share_link_id=722976699389)
+- [Group project repository](https://git.fhict.nl/I479233/semester-6-group-project)
 
 <hr>
 
