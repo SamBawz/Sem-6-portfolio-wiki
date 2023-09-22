@@ -34,7 +34,7 @@
 - [!!Reflection]()
 - Sprint 0
   - [!Plan of approach (afspraken en platformen/tools die we gebruiken)](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-plan-of-approach)
-  - [!Stakeholder communication (je rol en meeting files gaan hier)](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-stakeholder-communication)
+  - [!Stakeholder communication](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-stakeholder-communication)
   - [!Debriefing](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/group-debriefing)
 - Sprint 1 - Ideation
   - [!!Research document]()
