@@ -36,4 +36,3 @@ Communication channels that were used are as follows:
 | **<span dir="">Daily stand ups</span>**   | <span dir="">We have daily stand ups when we are on location, to update each other on progress and what we are going to do that day.  </span> |
 | **<span dir="">Sprint delivery</span>**   | <span dir="">After every sprint we have a delivery with the teachers and the project owner.  </span> |
 | **<span dir="">Retrospective</span>**   | <span dir="">After each sprint we have a retrospective to recap on what went well and what could go better for the next sprint.  </span> |
-
