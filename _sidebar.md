@@ -18,6 +18,7 @@
 
 ##### Workshops
 - [Design assignment 1](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-1)
+- [!!Design assignment 2](https://git.fhict.nl/I479233/semester-6-portfolio/-/wikis/design-assignment-2)
 ##### Solo project
 - [!!An overview]()
 - [!!Reflection]()
